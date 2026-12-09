@@ -1,0 +1,12 @@
+str = '1h 45m,360s,25m,30m 120s,2h 60s'
+times = (str.replace(' ', ',').split(','))
+min=0
+
+for time in times:    
+    if time[-1] == 'h':
+        min+=int(time[:-1])*60
+    elif time[-1] == 's':
+        min+=int(time[:-1])//60        
+    else:
+        min+=int(time[:-1])       
+print(min)
