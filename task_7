@@ -1,0 +1,10 @@
+def digit_root(num):
+    total_sum = num
+    while total_sum > 9:
+        digits = [int(d) for d in str(total_sum)]
+        total_sum = sum(digits)
+    print(total_sum)
+
+digit_root(4851)
+digit_root(97569)
+digit_root(889987)
